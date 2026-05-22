@@ -23,6 +23,11 @@
            
           </ul>
         </li>
+
+        <form class="d-flex" action="{% url 'logout' %}" method="POST">
+          {% csrf_token %}
+          <button class="btn-outline-success" type="submit">Logout</button>
+        </form>
        
       </ul>
       

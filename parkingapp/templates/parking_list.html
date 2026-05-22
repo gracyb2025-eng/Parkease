@@ -28,8 +28,8 @@
             <td>{{ parking.arrival_time }}</td>
             <td>{{ parking.parking_charge|floatformat:0 |intcomma }}</td>
             <td>
-                <a href="{% url 'edit_parking_reg' parking.id %}">Edit</a>
-                <a href="{% url 'delete_parking_reg' parking.id %}">Delete</a>
+                <a href="{% url 'edit_parking_reg' parking.id %}"class="btn btn secondary">Edit</a>
+                <a href="{% url 'delete_parking_reg' parking.id %}"btn btn warning>Delete</a>
             </td>
             </tr>
             {% endfor %}

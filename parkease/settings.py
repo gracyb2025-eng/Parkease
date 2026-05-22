@@ -125,4 +125,4 @@ CRISPY_TEMPLATE_PACK = "bootstrap5"
 
 LOGIN_URL = '/users/login/'
 LOGIN_REDIRECT_URL = '/parking/'
-LOGOUT_REDIRECT_URL = '/users/login/'
+
